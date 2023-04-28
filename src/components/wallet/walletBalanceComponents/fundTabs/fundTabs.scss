@@ -1,0 +1,75 @@
+.fundTabs {
+    border-top: 1px solid #BABABA;
+    margin-top: 47px;
+    position: relative;
+    .tabsArrowBorder{
+        padding-top: 41px;
+        position: relative;
+        &::before, &::after {
+            content: '';
+            position: absolute;
+            bottom: 100%;
+            right: 32px;
+            border: 50px solid transparent;
+            border-bottom-color: #BABABA;
+        }
+        &::after {
+            right: 33px;
+            border: 49px solid transparent;
+            border-bottom-color: #FBFBFB;
+        } 
+    } 
+}
+
+
+.processingOverlay {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top:0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+    background: rgba(237, 235, 235, 0.95);
+    text-align: center;  
+}
+.addFunds {
+    & + {
+        .processingOverlay {
+            &::before, &::after {
+                content: ''; 
+                position: absolute;
+                bottom: 100%;
+                right: 227px;
+                border: 50px solid transparent;
+                border-bottom-color: #BABABA;
+            }
+            &::after {
+                right: 229px; 
+                border: 48px solid transparent;
+                border-bottom-color: rgba(237, 235, 235, 1);;
+            } 
+        }
+    }
+}
+.withdrawFunds {
+    & + {
+        .processingOverlay {
+            &::before, &::after {
+                content: ''; 
+                position: absolute;
+                bottom: 100%;
+                right: 32px;
+                border: 50px solid transparent;
+                border-bottom-color: #BABABA;
+            }
+            &::after {
+                right: 34px; 
+                border: 48px solid transparent;
+                border-bottom-color: rgba(237, 235, 235, 1);;
+            } 
+        }
+    }
+}

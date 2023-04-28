@@ -1,0 +1,66 @@
+.otpcls {
+  margin-right: 22px
+}
+.otpbdr {
+  margin-right: 22px
+}
+.otpcls:last-child{
+  margin-right: 0 !important;
+}
+
+.otpbdr input {
+  border: 1px solid red !important;
+}
+
+.otpcls {
+input {
+  border: 1px solid #000000 !important;
+  margin: 0 !important;
+  &:focus {
+    box-shadow: none;
+    outline: none;
+  }
+}
+
+}
+
+.resendWrapper {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: -0.165px;
+  color: #969696;
+}
+.resend {
+  color: #000000;
+  margin-left: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: underline;
+}
+.alertText {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 300;
+  font-size: 16x;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+.otp-in > div{
+  justify-content: space-between;
+}
+@media only screen and (max-width: 1440px) {
+  .loginBox.otp h2 {
+      margin-bottom: 20px !important;
+      margin-top: 50px !important;
+  } 
+  .loginBox.otp {
+    .actionBox {
+      margin-top: 50px;
+
+    }
+  }
+  
+  }

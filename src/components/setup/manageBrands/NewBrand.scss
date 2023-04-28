@@ -1,0 +1,69 @@
+.textBrand.keyTextbox p {
+    font-family: 'Bebas';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #BABABA;
+}
+
+.textBrand p {
+    font-family: 'Bebas';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #000000;
+}
+
+.logoURL div p {
+    font-family: 'Bebas';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.1em;
+    color: #000000;
+}
+
+.MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation24.MuiDialog-paper.MuiDialog-paperScrollPaper.MuiDialog-paperWidthSm {
+    width: 100%;
+}
+
+.MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation24.MuiDialog-paper.MuiDialog-paperScrollPaper.MuiDialog-paperWidthSm {
+    overflow-y: visible !important;
+    // overflow-y:scroll!important;
+}
+
+
+
+.createBrandPopUp {
+    .uploadBtnTitle {
+        margin-bottom: 20px;
+    }
+    .uploadLogo_main {
+        margin-top: 0;
+        
+
+        .img-holder {
+            height: 137px;
+            img {
+                width: 36%;
+            }
+        }
+
+        .img-holder-active {
+            height: 137px;
+            min-height: 137px;
+
+            img {
+                height: 125px;
+            }
+
+        }
+    }
+}

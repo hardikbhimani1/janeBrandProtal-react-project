@@ -1,0 +1,85 @@
+.TableFormat {
+    table {
+        width: 100%;
+        border: 0;
+        background: transparent;
+        text-align: center;
+
+        thead {
+            background: transparent;
+            border: 0;
+
+            tr {
+                background: transparent;
+                border: 0;
+
+                th {
+                    background: transparent;
+                    font-family: 'Bebas';
+                    font-style: normal;
+                    font-weight: 400;
+                    font-size: 20px;
+                    text-align: center !important;
+                    border-bottom: 1px solid #979797;
+                    padding: 9px;
+                    color: #B8B8B8;
+                    white-space: nowrap;
+                    &:first-child {
+                        padding-left: 0;
+                        text-align: left !important;
+                    }
+                    &:last-child {
+                        padding-right: 0;
+                        text-align: right !important;
+                    }
+                }
+            }
+        }
+
+        tbody {
+            background: transparent;
+            border: 0;
+
+            tr {
+                background: transparent;
+                border: 0;
+
+                td {
+                    background: transparent;
+                    font-family: 'Barlow';
+                    font-style: normal;
+                    font-weight: 400;
+                    font-size: 20px;
+                    color: #000;
+                    text-align: center !important;
+                    border-bottom: 1px solid #979797;
+                    padding: 20px 10px;
+                    &:first-child {
+                        padding-left: 0;
+                        text-align: left !important;
+                    }
+                    &:last-child {
+                        padding-right: 0;
+                        text-align: right !important;
+                    }
+                    svg {
+                        cursor: pointer;
+                    }
+                }
+
+                .tableAction {
+                    position: relative;
+                    padding-right: 30px;
+
+                    svg {
+                        position: absolute;
+                        right: 10px;
+                        top: 13px;
+                        font-size: 28px;
+                        color: #979797;
+                    }
+                }
+            } 
+        }
+    }
+}

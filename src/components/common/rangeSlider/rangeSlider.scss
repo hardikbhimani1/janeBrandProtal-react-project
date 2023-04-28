@@ -1,0 +1,80 @@
+.rangeSlider {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+
+    .MuiSlider-root {
+        width: 160px;
+
+        .MuiSlider-rail {
+            background-color: #CACACA;
+        }
+
+        .MuiSlider-track {
+            background-color: #000;
+            border: 1px solid #000;
+        }
+
+        .MuiSlider-thumb {
+            background-color: #000;
+            width: 15px;
+            height: 15px;
+        }
+    }
+
+    .rangeValue {
+        width: 34px;
+
+        input {
+            border-radius: 0;
+            border: none;
+            outline: none;
+            padding: 0;
+            margin: 0;
+            font-family: 'Barlow';
+            font-style: normal;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 22px;
+            letter-spacing: 0.1em;
+            color: #000000;
+
+            &:focus {
+                border: none;
+                outline: none;
+                box-shadow: none;
+            }
+        }
+
+        &::before {
+            border: none !important;
+        }
+
+        &::after {
+            border: none !important;
+        }
+    }
+
+    .sliderControl {
+        display: flex;
+        width: 12px;
+        flex-direction: column;
+        gap: 0;
+        margin-right: 0;
+
+        svg {
+            padding: 0;
+            margin: 0;
+            width: 30px;
+            cursor: pointer;
+
+            &:first-child {
+                margin-top: 0;
+            }
+
+            &:last-child {
+                margin-top: -10px;
+            }
+        }
+    }
+}

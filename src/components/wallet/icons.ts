@@ -1,0 +1,11 @@
+export { default as linkW } from "../../statics/svgs/linkW.svg"; 
+export { default as virtualW } from "../../statics/svgs/virtualW.svg";
+export { default as accountIcon } from "../../statics/svgs/accountIcon.svg";
+export { default as settingIcon } from "../../statics/svgs/settingIcon.svg";
+export { default as bankIcon } from "../../statics/svgs/bankIcon.svg";
+export { default as qrCode } from "../../statics/svgs/qrCode.svg";
+export { default as graphImage } from "../../statics/svgs/graphImage.svg";
+export { default as bagIcon } from "../../statics/svgs/bagIcon.svg";
+export { default as changeAcIcon } from "../../statics/svgs/changeAcIcon.svg";
+export { default as tickIcon } from "../../statics/svgs/tick.svg";
+export { default as bankNotLinkedIcon } from "../../statics/svgs/bankNotLinkedIcon.svg";

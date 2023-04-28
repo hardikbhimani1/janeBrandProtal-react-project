@@ -1,0 +1,124 @@
+.mainSkeletonLoader {
+    .sHeader {
+        height: 100px;
+        width: 100%;
+        background: #fff;
+        border-bottom: 1px solid #CDCDCD;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 40px;
+
+        // .MuiSkeleton-root {
+        //     transform: scale(1, 0.95);
+        // }
+    }
+
+    .sContentWarpper {
+        height: calc(100vh - 100px);
+        width: 100%;
+        display: flex;
+
+        .sLeftBar {
+            width: 270px;
+            height: calc(100vh - 100px);
+            background: #fff;
+            border-right: 1px solid #CDCDCD;
+            padding: 31px 30px 20px 40px;
+        }
+
+        .sRightContent {
+            width: calc(100vw - 270px);
+            height: calc(100vh - 100px);
+            background: #FBFBFB;
+            padding: 30px 40px 70px 51px;
+        }
+    }
+}
+
+.dealDetailsSkeleton {
+    width: 100%;
+
+    .sContent {
+        width: 100%;
+        display: flex;
+        gap: "82px";
+        justify-content: space-between;
+
+        .sContentLeft {
+            width: calc(100% - 416px);
+
+            .sPageHeader {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 30px;
+            }
+        }
+
+        .sContentRight { 
+            width: 334px; 
+            .whiteBox { 
+                background: #FFFFFF;
+                border-radius: 4px;
+                padding: 10px 28px 28px;
+                margin-top: 55px;
+            }
+
+            .sPageHeader {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 30px;
+            }
+        }
+    }
+}
+
+.createBadgeSkeleton {
+    .sContent {
+        width: 100%;
+        display: flex;
+        gap: 50px;
+        justify-content: center;
+        margin: 70px 0 0;
+        .commonBox {
+            width: 30%;
+            .MuiSkeleton-root {
+            transform: scale(1, 0.90);
+        }
+        }
+    }
+    .actionBox {
+        width: 100%;
+        display: flex; 
+        justify-content: center;
+        div {
+            width: auto;
+        }
+    }
+}
+
+.badgeDetailsSkeleton {
+    .sContent {
+        width: 85%;
+        display: flex;
+        gap: 50px;
+        justify-content: space-between;
+        margin: 20px 0 0;
+        .commonBox {
+            width: 42%;
+            .MuiSkeleton-root {
+            transform: scale(1, 0.70);
+        }
+        }
+    }
+    .actionBox {
+        width: 100%;
+        display: flex; 
+        justify-content: center;
+        div {
+            width: auto;
+        }
+    }
+}

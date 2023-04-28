@@ -1,0 +1,50 @@
+.commonBox {
+  width: 100%;
+  &.active {
+    filter: brightness(0);
+  }
+  &.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
+.badgeBox.active{
+    h2{
+      color: #000;
+    }
+    svg{
+      color: #000;
+    }
+}
+.cirlceActive {
+	width: 300px !important;
+	height: 300px !important;
+	border-radius: 50% !important;
+	border-color: #000 !important;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+  position: relative;
+  &::after {
+    position: absolute;
+    content: url(../../../statics/svgs/arrowLeft.svg);
+    right: -45px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  h2 {
+    display: none;
+  }
+  .badgeBoxImg {
+    width: 300px !important;
+    position: relative;
+  }
+}
+.commonBox.noArrow{
+  .cirlceActive{
+    &::after {
+     display: none !important;
+    }
+  }
+}

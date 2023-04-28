@@ -1,0 +1,79 @@
+.customizeAccordion {
+    box-shadow: none !important;
+    background: #FFFFFF !important;
+    border: 1px solid #000000 !important;
+    border-radius: 4px !important;
+    border-bottom: 4px solid #000000 !important;
+    padding: 28px 20px 28px 28px !important;
+    margin-bottom: 35px;
+
+    .accordionHeader {
+        padding: 0 !important;
+
+        .accordionTitle {
+            font-family: 'Bebas';
+            font-style: normal;
+            font-weight: 400;
+            font-size: 30px;
+            line-height: 36px;
+            color: #000000;
+            letter-spacing: 0.1em;
+            margin-bottom: 8px;
+        }
+
+        .accordionSubTitle {
+            font-family: 'Barlow';
+            font-style: normal;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 19px;
+            color: #000000;
+            letter-spacing: 0.1em;
+        }
+
+        >div {
+            margin: 0 !important;
+            width: calc(100% - 100px);
+        }
+
+        .MuiAccordionSummary-expandIconWrapper {
+            position: relative;
+            color: #000 !important;
+            border: 1px solid #DFDFDF;
+            border-radius: 4px;
+            width: 40px;
+            height: 40px;
+            line-height: 35px;
+            display: flex !important;
+            justify-content: center;
+            align-items: center;
+            margin-top: -45px !important;
+        }
+
+        .css-dx2m1e-MuiPaper-root-MuiAccordion-root::before {
+            display: none !important;
+        }
+
+        .MuiAccordionSummary-expandIconWrapper.Mui-expanded {
+            width: 40px;
+            height: 40px;
+            float: right;
+            background: url(../../statics/svgs/minus.svg) center center no-repeat !important;
+            position: relative;
+            border: 1px solid #000;
+        }
+
+        .css-yw020d-MuiAccordionSummary-expandIconWrapper.Mui-expanded {
+            transform: rotate(0) !important;
+        }
+
+        .MuiAccordionSummary-expandIconWrapper.Mui-expanded svg {
+            display: none;
+        }
+    }
+
+    .accordionBody {
+        margin: 0;
+        padding: 28px 0 0;
+    }
+}

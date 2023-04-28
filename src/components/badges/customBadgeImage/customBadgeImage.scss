@@ -1,0 +1,232 @@
+.customBadgeImageWarpper {
+    margin: -30px 0;
+    display: flex;
+    background-color: #FBFBFB;
+
+    .canvasContent {
+        width: calc(100vw - 442px);
+        max-height: calc(100vh - 100px);
+        padding: 30px 30px 30px 60px;
+    }
+
+    .customBadgeImageTabs {
+        height: calc(100vh - 100px);
+        width: 442px;
+        background-color: #fff;
+
+        .tabWarpper {
+            height: calc(100vh - 100px);
+
+            .tabOption {
+                max-height: calc(100vh - 100px);
+                width: 154px;
+                overflow-y: auto;
+                scrollbar-width: thin;
+                border-right: 1px solid #B8B8B8;
+                padding: 30px 0 0;
+                gap: 30px;
+
+                button {
+                    padding: 0;
+                    display: flex;
+                    align-items: center;
+                    flex-direction: column;
+                    justify-content: center;
+                    gap: 27px;
+                    position: relative;
+                    font-family: 'Bebas';
+                    font-style: normal;
+                    font-weight: 400;
+                    font-size: 20px;
+                    line-height: normal;
+                    letter-spacing: 0.1em;
+                    color: #000000;
+                    margin-bottom: 30px;
+                    transition: all 0.3s ease-out;
+
+                    &::after {
+                        content: "";
+                        width: 65px;
+                        height: 65px;
+                        border: 1px solid #B8B8B8;
+                        border-radius: 4px;
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        right: 0;
+                        margin: auto;
+                        transition: all 0.3s ease-out;
+                    }
+
+                    svg {
+                        width: 30px;
+                        height: auto;
+                        margin: 18px 0 0;
+                        position: relative;
+                        z-index: 2;
+                        transition: all 0.3s ease-out;
+                        fill: #000;
+                        stroke: #000;
+                    }
+                }
+
+                .Mui-selected {
+                    &::after {
+                        content: "";
+                        background-color: #B8B8B8;
+                        transition: all 0.3s ease-out;
+                    }
+
+                    svg {
+                        fill: #fff;
+                        stroke: #fff;
+                        transition: all 0.3s ease-out;
+                    }
+                }
+
+                .MuiTabs-indicator {
+                    display: none
+                }
+            }
+
+            .tabContent {
+                width: 288px;
+                max-height: calc(100vh - 100px);
+                overflow-y: auto;
+                scrollbar-width: thin;
+                border-right: 1px solid #B8B8B8;
+                padding: 25px 35px;
+
+                & div {
+                    padding: 0;
+
+                    h2 {
+                        font-family: 'Bebas';
+                        font-style: normal;
+                        font-weight: 400;
+                        font-size: 30px;
+                        line-height: 36px;
+                        text-align: center;
+                        letter-spacing: 0.1em;
+                        color: #000000;
+                        margin: 0 0 30px;
+                    }
+
+                    .itemRow {
+                        margin-bottom: 30px;
+
+                        .itemRowHeading {
+                            font-family: 'Bebas';
+                            font-weight: 400;
+                            letter-spacing: 0.1em;
+                            margin: 0 0 15px;
+                            font-size: 20px;
+                            color: #000;
+                        }
+
+                        .itemAlignment {
+                            display: flex;
+                            gap: 20px;
+
+                            button {
+                                margin: 0;
+                                padding: 0;
+
+                                svg {
+                                    color: #CACACA;
+                                }
+
+                                &.active {
+                                    svg {
+                                        color: #000;
+                                    }
+                                }
+                            }
+                        }
+
+                        &.shapeAndTextColor {
+                            .inputField {
+                                position: relative;
+                                display: block;
+                                width: 100%;
+
+                                label {
+                                    background: rgba(255, 255, 255, 0.5);
+                                    border: 1px solid #E2E1E1;
+                                    border-radius: 4px;
+                                    height: 50px;
+                                    padding: 13px 15px;
+                                    font-family: "Barlow";
+                                    font-style: normal;
+                                    font-weight: 400;
+                                    font-size: 18px;
+                                    line-height: 22px;
+                                    letter-spacing: 0.1em;
+                                    color: #000000;
+                                    display: block;
+                                    width: 100%;
+                                    max-width: 100%;
+                                    position: relative;
+                                    top: unset;
+                                    transform-origin: unset;
+                                    transform: unset;
+
+                                    &+.MuiInput-root {
+                                        position: absolute;
+                                        border-radius: 4px;
+                                        border: none;
+                                        outline: none;
+                                        padding: 0;
+                                        width: 25px;
+                                        height: 25px;
+                                        margin: 0;
+                                        right: 15px;
+                                        top: 15px;
+                                        overflow: hidden;
+
+                                        input {
+                                            border-radius: 4px;
+                                            border: none;
+                                            outline: none;
+                                            padding: 0;
+                                            margin: 0;
+                                            width: 25px;
+                                            height: 25px;
+
+                                            &:focus {
+                                                border: none;
+                                                outline: none;
+                                                box-shadow: none;
+                                            }
+                                        }
+                                        &::before {
+                                            border: none !important;
+                                        }
+                                        &::after {
+                                            border: none !important;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                .uploadLogo_main .img-holder {
+                    height: 100px;
+                    width: 100%;
+                }
+
+                .uploadLogo_main .img-holder-active {
+                    height: 100px;
+                    width: 100%;
+                    min-height: auto;
+
+                    img {
+                        height: 85px;
+                    }
+                }
+            }
+        }
+    }
+}

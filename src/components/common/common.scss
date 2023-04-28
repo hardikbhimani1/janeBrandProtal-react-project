@@ -1,0 +1,174 @@
+.inputField {
+  input {
+    font-family: "Barlow";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0.1em;
+    color: #000;
+    &::placeholder {
+      color: #dfdfdf !important;
+      opacity: 1 !important;
+    }
+
+    &::-webkit-input-placeholder {
+      /* Chrome/Opera/Safari */
+      color: #dfdfdf !important;
+      opacity: 1 !important;
+    }
+
+    &::-moz-placeholder {
+      /* Firefox 19+ */
+      color: #dfdfdf !important;
+      opacity: 1 !important;
+    }
+
+    &::-ms-input-placeholder {
+      /* IE 10+ */
+      color: #dfdfdf !important;
+      opacity: 1 !important;
+    }
+
+    &::-moz-placeholder {
+      /* Firefox 18- */
+      color: #dfdfdf !important;
+      opacity: 1 !important;
+    }
+  }
+
+  > div::before {
+    border-bottom: 1px solid #bababa;
+  }
+
+  > div::after {
+    border-bottom: 2px solid #bababa;
+  }
+
+  > div:hover::before {
+    border-bottom: 2px solid #999 !important;
+  }
+
+  > div:hover::after {
+    border-bottom: 2px solid #999 !important;
+  }
+}
+
+// Custome button start
+button[disabled] {
+  background-color: #bcbcbc !important;
+  color: #fff !important;
+  border-color: #bcbcbc;
+}
+
+.buttonLoader {
+  height: 24px;
+  width: 24px;
+  margin-left: 14px;
+}
+
+.primaryBtn {
+  &:active,
+  &:hover,
+  &:focus {
+    box-shadow: none;
+    background-color: black !important;
+    color: #fff;
+  }
+}
+// Custome button end
+
+.inputTextArea {
+  textarea {
+    width: 100%;
+    font-family: "Barlow";
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    font-size: 20px;
+    line-height: 27px;
+    color: #000000;
+    font-style: normal;
+    background-color: transparent;
+  }
+  fieldset {
+    border-radius: 4px;
+    border: 1px solid #bababa;
+    background-color: transparent;
+    border-color: #bababa !important ;
+    &:hover {
+      border: 2px solid #999 !important;
+    }
+    &:focus {
+      border: 2px solid #999 !important;
+      background-color: transparent;
+      box-shadow: none;
+    }
+    &:focus-visible {
+      outline: none;
+      box-shadow: none !important;
+    }
+  }
+}
+.customDropDown {
+  .css-1rxz5jq-MuiSelect-select-MuiInputBase-input-MuiInput-input:focus {
+    background-color: transparent;
+    border-radius: 0;
+  }
+  .css-a3l6o-MuiInputBase-root-MuiInput-root-MuiSelect-root::after {
+    border-bottom: 2px solid #bababa;
+  }
+  .css-a3l6o-MuiInputBase-root-MuiInput-root-MuiSelect-root:hover:not(
+      .Mui-disabled
+    )::before {
+    border-bottom: 2px solid #999;
+  }
+}
+
+.optionBtn.unSelected {
+  border: 1px solid #b8b8b8 !important;
+  background-color: transparent !important;
+  color: #b8b8b8 !important;
+  cursor: "pointer";
+}
+
+// upload image input start
+.upload-btn-wrapper {
+  position: relative;
+}
+
+.upload-btn-wrapper input[type="file"] {
+  font-size: 100px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  opacity: 0;
+  height: 58px;
+  width: 196px;
+  margin: auto;
+}
+
+// upload image input end
+
+.css-1u3bzj6-MuiFormControl-root-MuiTextField-root {
+  width: 100%;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+h6.textAdormentStyle {
+  font-family: "Barlow";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0.1em;
+  color: #000;
+}
